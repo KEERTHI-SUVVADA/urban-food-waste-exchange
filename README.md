@@ -128,6 +128,8 @@ flutter run
 ## 👨‍💻 Team / Author
 
 * Keerthi Suvvada
+* Vedhanshi Reddy
+* Bokka Harika
 
 ---
 
